@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+
+body {
+    background-color: rgb(255, 200, 171);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+}
+
+.container {
+    background-color: rgb(252, 174, 132);
+    width: max-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    border-radius: 40px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-shadow: 0.5em 0.5em 1em rgb(0, 0, 0, 0.3);
+}
+
+#presentation {
+    flex-direction: column;
+    background-color: rgb(255, 196, 165);
+}
+
+#presentation img {
+    height: 310px;
+    width: auto;
+}
+
+img {
+    margin: 10px;
+    border-radius: 50px;
+    box-shadow: 0.5em 0.5em 1em rgb(0, 0, 0, 0.3);
+    transition: 0.3s ease-in-out;
+}
+
+#presentation img:hover {
+    transform: scale(1.06); 
+    box-shadow: 0.7em 0.7em 1.2em rgb(0, 0, 0, 0.5);
+    z-index: 10; 
+    position: relative;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+#shown-liste {
+    flex-direction: column;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+#shown-liste ul {
+    transition: 0.1s ease-in-out;
+    text-align: left;
+}
+
+#shown-liste ul:hover {
+    transform: scale(1.06);
+}
+
+#contenu {
+    margin-top: auto;
+    margin-bottom: auto;
+    overflow: hidden;
+    max-width: 1000px; /* Une largeur max suffisante pour ton texte */
+    
+    /* Le secret 1 : L'animation fluide de la largeur */
+    transition: max-width 0.5s ease-in-out, padding 0.4s ease-in-out;
+    /* Le secret 2 : Empêche le texte de passer à la ligne quand la div rétrécit */
+    white-space: nowrap; 
+    
+    /* Un peu d'espace entre le premier bloc et le texte qui se déroule */
+    padding-left: 20px;
+    list-style-type: none;
+}
+
+.contenu-hidden {
+    max-width: 0 !important;
+    padding-left: 0 !important; /* On enlève le padding pour que ça disparaisse complètement */
+    
+}
